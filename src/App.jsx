@@ -31,7 +31,7 @@ function App() {
 
   return (
     <>
-      <h1>Distionary App</h1>
+      <h1>Dictionary App</h1>
       <input
         type="text"
         placeholder="Search for a word..."
